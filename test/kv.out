@@ -1,0 +1,11 @@
+--- get
+banix
+1 & 2 | <3>
+--- list app.
+app.name=banix
+app.note=1 & 2 | <3>
+--- missing key
+exit 1
+--- delete
+app.note=1 & 2 | <3>
+other.x=7
